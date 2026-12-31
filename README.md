@@ -5,12 +5,13 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 ## ✅ Requisitos
 
 - **Home Assistant** con **[HACS](https://hacs.xyz) instalado**.
-- Pulsa el botón **«Abrir en HACS»** de la integración → se abre HACS y la **añade como repositorio personalizado** (alta). También puedes hacerlo a mano en *HACS → ⋮ → Repositorios personalizados* pegando `https://github.com/DIAZGZA/<repo>` y eligiendo la categoría.
+- Pulsa el botón **«Abrir en HACS»** de la integración → se abre HACS y la **añade como repositorio personalizado** (alta). También a mano en *HACS → ⋮ → Repositorios personalizados* pegando `https://github.com/DIAZGZA/<repo>` y eligiendo la categoría.
 - **Descarga** la integración/tarjeta en HACS, **reinicia** Home Assistant y añádela (*Ajustes → Dispositivos y servicios*, o la tarjeta en tu panel).
-- Categoría: **integración** (la mayoría) o **tarjeta Lovelace** (plugin), indicada en cada botón.
+- Categoría: **integración** (la mayoría) o **tarjeta Lovelace** (plugin), indicada en cada fila.
 - Hechas y mantenidas por **DIAZGZA** · *for Home Assistant*. Muchas con documentación en **varios idiomas** (ES/EN/FR/IT/DE/PT).
 
 > ℹ️ Los **add-ons** de DIAZGZA (que necesitan Supervisor) están en su propio catálogo: **[mis-repositorios-ha](https://github.com/DIAZGZA/mis-repositorios-ha)**.
+> Las marcadas con **🔁 también add-on** viven en un repo mixto y están además en ese catálogo.
 
 ## 📚 Integraciones disponibles
 
@@ -34,6 +35,7 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 
 | Integración | Tipo | Para qué sirve | Alta en HACS |
 |---|---|---|---|
+| **ha-bentel-absoluta** | Integración · 🔁 también add-on | Integra la central de seguridad Bentel Absoluta (no oficial): armar/desarmar, zonas. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-bentel-absoluta&category=integration) |
 | **visonic** | Integración | Integración para alarmas Visonic. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=visonic&category=integration) |
 | **home-assistant-hikvision-intercom** | Integración | Control de accesos smplwise (WisKey): portero, puerta, identidad y eventos con vídeo y audio. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=home-assistant-hikvision-intercom&category=integration) |
 
@@ -47,6 +49,7 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 
 | Integración | Tipo | Para qué sirve | Alta en HACS |
 |---|---|---|---|
+| **HA-Stream_dashboard-SmartTv** | Integración · 🔁 también add-on | Emite paneles/dashboards de Home Assistant a tu Smart TV (DLNA). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=HA-Stream_dashboard-SmartTv&category=integration) |
 | **sony_projector-old** | Integración | Soporte para proyectores Sony (protocolo SDCP). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=sony_projector-old&category=integration) |
 | **ha_netflix_pro** | Integración | Integración Netflix Pro para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha_netflix_pro&category=integration) |
 | **ha_amazon_pro** | Integración | Integración Amazon Pro para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha_amazon_pro&category=integration) |
