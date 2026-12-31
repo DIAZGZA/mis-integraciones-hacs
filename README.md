@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Integraciones HACS de DIAZGZA for Home Assistant" width="640"></p>
+
 # 🧩 Integraciones HACS de DIAZGZA para Home Assistant
 
 Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**. Pulsa **«Abrir en HACS»** en cualquiera y se **da de alta** en tu HACS con un clic; luego solo la descargas.
@@ -8,7 +10,7 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 - Pulsa el botón **«Abrir en HACS»** de la integración → se abre HACS y la **añade como repositorio personalizado** (alta). También a mano en *HACS → ⋮ → Repositorios personalizados* pegando `https://github.com/DIAZGZA/<repo>` y eligiendo la categoría.
 - **Descarga** la integración/tarjeta en HACS, **reinicia** Home Assistant y añádela (*Ajustes → Dispositivos y servicios*, o la tarjeta en tu panel).
 - Categoría: **integración** (la mayoría) o **tarjeta Lovelace** (plugin), indicada en cada fila.
-- Hechas y mantenidas por **DIAZGZA** · *for Home Assistant*. Muchas con documentación en **varios idiomas** (ES/EN/FR/IT/DE/PT).
+- Todas llevan **logo e icono** y la firma **DIAZGZA** · *for Home Assistant*. Muchas con documentación en **varios idiomas** (ES/EN/FR/IT/DE/PT).
 
 > ℹ️ Los **add-ons** de DIAZGZA (que necesitan Supervisor) están en su propio catálogo: **[mis-repositorios-ha](https://github.com/DIAZGZA/mis-repositorios-ha)**.
 > Las marcadas con **🔁 también add-on** viven en un repo mixto y están además en ese catálogo.
@@ -29,7 +31,7 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 |---|---|---|---|
 | **HA-Red-Mesh** | Tarjeta | Tarjeta con el mapa de tu red AiMesh de ASUS: nodos, aparatos, itinerancia y consejos. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=HA-Red-Mesh&category=plugin) |
 | **ha-tplink_wpa8631p** | Integración | Integración para adaptadores PLC TP-Link TL-WPA8631P. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-tplink_wpa8631p&category=integration) |
-| **Ha-Powerline** | Integración | Integración Powerline para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Powerline&category=integration) |
+| **Ha-Powerline** | Integración | Monitoriza y controla adaptadores PLC HomePlug AV/AV2 por Ethernet (capa 2), sin IP ni WiFi (como la app tpPLC). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Powerline&category=integration) |
 
 ### 🔐 Seguridad y accesos
 
@@ -58,7 +60,7 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 
 | Integración | Tipo | Para qué sirve | Alta en HACS |
 |---|---|---|---|
-| **angel_agent** | Integración | Angel: agente/asistente de IA para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=angel_agent&category=integration) |
+| **angel_agent** | Integración | Angel Sudo Agent: controla el add-on Angel Sudo Agent desde Home Assistant (adaptación de @carlostkd). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=angel_agent&category=integration) |
 | **ha-tools** | Tarjeta | Panel todo-en-uno con más de 20 herramientas (visor de trazas, salud de dispositivos, energía, etc.). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-tools&category=plugin) |
 
 ### 🧹 Hogar
@@ -67,12 +69,17 @@ Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**
 |---|---|---|---|
 | **Ha-Roomba-Plus-Posiciones** | Integración | Extras de posiciones para el robot Roomba+ (ha_roomba_plus). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Roomba-Plus-Posiciones&category=integration) |
 
+### 🚌 Transporte
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **mi-repositorio-casetero** | Integración | El Casetero: próximo autobús de la Línea 603 (Zaragoza–Casetas, CTAZ) como sensores. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=mi-repositorio-casetero&category=integration) |
+
 ### 📦 Otros
 
 | Integración | Tipo | Para qué sirve | Alta en HACS |
 |---|---|---|---|
-| **ha-spatial-hub** | Integración | Integración Spatial Hub para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-spatial-hub&category=integration) |
-| **mi-repositorio-casetero** | Integración | Integración personalizada de DIAZGZA para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=mi-repositorio-casetero&category=integration) |
+| **ha-spatial-hub** | Integración | Spatial Hub (preview): genera el plano real de tu vivienda a partir de cómo es de verdad. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-spatial-hub&category=integration) |
 
 ---
 
