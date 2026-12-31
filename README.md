@@ -1,0 +1,76 @@
+# 🧩 Integraciones HACS de DIAZGZA para Home Assistant
+
+Catálogo de **integraciones y tarjetas** (HACS) propias para **Home Assistant**. Pulsa **«Abrir en HACS»** en cualquiera y se **da de alta** en tu HACS con un clic; luego solo la descargas.
+
+## ✅ Requisitos
+
+- **Home Assistant** con **[HACS](https://hacs.xyz) instalado**.
+- Pulsa el botón **«Abrir en HACS»** de la integración → se abre HACS y la **añade como repositorio personalizado** (alta). También puedes hacerlo a mano en *HACS → ⋮ → Repositorios personalizados* pegando `https://github.com/DIAZGZA/<repo>` y eligiendo la categoría.
+- **Descarga** la integración/tarjeta en HACS, **reinicia** Home Assistant y añádela (*Ajustes → Dispositivos y servicios*, o la tarjeta en tu panel).
+- Categoría: **integración** (la mayoría) o **tarjeta Lovelace** (plugin), indicada en cada botón.
+- Hechas y mantenidas por **DIAZGZA** · *for Home Assistant*. Muchas con documentación en **varios idiomas** (ES/EN/FR/IT/DE/PT).
+
+> ℹ️ Los **add-ons** de DIAZGZA (que necesitan Supervisor) están en su propio catálogo: **[mis-repositorios-ha](https://github.com/DIAZGZA/mis-repositorios-ha)**.
+
+## 📚 Integraciones disponibles
+
+### ⚡ Energía y facturas
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **Ha-Naturgy** | Integración | Integración no oficial de Naturgy: facturas, consumos, contratos y amortización de placas solares. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Naturgy&category=integration) |
+| **Ha-Naturgy-Red** | Integración | Comparte los datos de Ha-Naturgy con un segundo Home Assistant sin reconectar con Naturgy. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Naturgy-Red&category=integration) |
+| **ha-pdf-invoice-parser** | Integración | Extrae datos de facturas PDF como sensores (perfil preconfigurado para Naturgy: luz + batería virtual). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-pdf-invoice-parser&category=integration) |
+
+### 🌐 Red
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **HA-Red-Mesh** | Tarjeta | Tarjeta con el mapa de tu red AiMesh de ASUS: nodos, aparatos, itinerancia y consejos. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=HA-Red-Mesh&category=plugin) |
+| **ha-tplink_wpa8631p** | Integración | Integración para adaptadores PLC TP-Link TL-WPA8631P. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-tplink_wpa8631p&category=integration) |
+| **Ha-Powerline** | Integración | Integración Powerline para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Powerline&category=integration) |
+
+### 🔐 Seguridad y accesos
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **visonic** | Integración | Integración para alarmas Visonic. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=visonic&category=integration) |
+| **home-assistant-hikvision-intercom** | Integración | Control de accesos smplwise (WisKey): portero, puerta, identidad y eventos con vídeo y audio. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=home-assistant-hikvision-intercom&category=integration) |
+
+### 🔒 Certificados
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **ha-local-cert-manager** | Integración | Crea, instala y renueva un certificado TLS local con openssl. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-local-cert-manager&category=integration) |
+
+### 🎬 Multimedia
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **sony_projector-old** | Integración | Soporte para proyectores Sony (protocolo SDCP). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=sony_projector-old&category=integration) |
+| **ha_netflix_pro** | Integración | Integración Netflix Pro para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha_netflix_pro&category=integration) |
+| **ha_amazon_pro** | Integración | Integración Amazon Pro para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha_amazon_pro&category=integration) |
+
+### 🤖 IA y paneles
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **angel_agent** | Integración | Angel: agente/asistente de IA para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=angel_agent&category=integration) |
+| **ha-tools** | Tarjeta | Panel todo-en-uno con más de 20 herramientas (visor de trazas, salud de dispositivos, energía, etc.). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-tools&category=plugin) |
+
+### 🧹 Hogar
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **Ha-Roomba-Plus-Posiciones** | Integración | Extras de posiciones para el robot Roomba+ (ha_roomba_plus). | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=Ha-Roomba-Plus-Posiciones&category=integration) |
+
+### 📦 Otros
+
+| Integración | Tipo | Para qué sirve | Alta en HACS |
+|---|---|---|---|
+| **ha-spatial-hub** | Integración | Integración Spatial Hub para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=ha-spatial-hub&category=integration) |
+| **mi-repositorio-casetero** | Integración | Integración personalizada de DIAZGZA para Home Assistant. | [![Abrir en HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=mi-repositorio-casetero&category=integration) |
+
+---
+
+<sub>Catálogo mantenido por <b>DIAZGZA</b> · <i>for Home Assistant</i>. Los botones «Abrir en HACS» usan <a href="https://my.home-assistant.io">my.home-assistant.io</a>.</sub>
